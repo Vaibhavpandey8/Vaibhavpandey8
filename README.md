@@ -129,30 +129,17 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3 align="center">🧠 Adaptive-RAG</h3>
-      <p align="center"><b>Complexity-Aware Retrieval-Augmented Generation</b></p>
+      <p align="center"><b>Query-Adaptive Hybrid Document Assistant (LangChain LCEL • FastAPI • Google Gemini)</b></p>
       <ul>
-        <li><b>Dynamic Routing:</b> Classifies query complexity to route across No-Retrieval, Single-Step RAG, and Multi-Step IRCoT strategies.</li>
-        <li><b>Hybrid Retrieval:</b> Combines BM25 &amp; dense vector retrieval with LLM reasoning pipelines for single-hop and multi-hop QA.</li>
-        <li><b>Full-Stack App:</b> End-to-end backend &amp; interactive frontend for real-time retrieval inspection and benchmarking.</li>
+        <li><b>2-Stage Hybrid Router:</b> Dynamically classifies query complexity and dispatches across Direct LLM (Route A), Single-Hop Corrective RAG (Route B), and Multi-Hop Query Decomposition (Route C) with an asymmetric safety fallback.</li>
+        <li><b>Hybrid Search + RRF &amp; CRAG:</b> Fuses Okapi BM25 with Google Gemini dense embeddings via Reciprocal Rank Fusion, plus a 0–10 Corrective RAG reranker, auto-retry, and hallucination abstention guardrail.</li>
+        <li><b>Benchmark Impact:</b> Achieved <b>94.4% keyword recall accuracy</b> (+32.4% over Naive RAG) with an interactive Chat, Benchmark &amp; Architecture web UI.</li>
       </ul>
       <p align="center">
+        <a href="https://adaptive-rag.tech">🌐 Live Demo</a> •
         <a href="https://github.com/Vaibhavpandey8/Adaptive-RAG">💻 GitHub Repo</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🌿 Plant Leaf Disease Detection</h3>
-      <p align="center"><b>Attention-Enhanced CNN &amp; Explainable AI (XAI)</b></p>
-      <ul>
-        <li><b>CBAM-VGG16 Architecture:</b> Integrates channel &amp; spatial attention modules after VGG16 blocks for fine-grained leaf classification.</li>
-        <li><b>High Generalization:</b> Achieved <b>98.87% accuracy</b> across 5 benchmark crop datasets (PlantVillage, Maize, Apple, Rice, Embrapa).</li>
-        <li><b>Explainability:</b> Grad-CAM visual heatmaps with CLAHE contrast enhancement &amp; augmentation pipeline.</li>
-      </ul>
-      <p align="center">
-        <a href="https://github.com/Vaibhavpandey8/Plant_Detection">💻 GitHub Repo</a> •
-        <a href="https://www.kaggle.com/code/vaibhavpandey74/cnn-project">📓 Kaggle Notebook</a> •
-        <a href="https://arxiv.org/abs/2512.17864">📄 Paper</a>
       </p>
     </td>
   </tr>
